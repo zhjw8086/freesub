@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaohe
   type: ss
+  server: 40.112.65.152
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: xkGgYccTJ8ngwNAg
+  udp: true
+- name: 🇮🇪 IE 02 - xiaohe
+  type: ss
+  server: 52.236.66.41
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6bfIEo8ZyJycDRxH
+  udp: true
+- name: 🇮🇪 IE 03 - xiaohe
+  type: ss
   server: 52.236.66.41
   port: 443
   cipher: chacha20-ietf-poly1305
@@ -17,11 +31,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇪 IE 01 - xiaohe
+  - 🇮🇪 IE 02 - xiaohe
+  - 🇮🇪 IE 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇪 IE 01 - xiaohe
+  - 🇮🇪 IE 02 - xiaohe
+  - 🇮🇪 IE 03 - xiaohe
 rules:
 - MATCH,PROXIES
