@@ -11,49 +11,17 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  type: vless
-  server: api.14887277.xyz
-  port: 443
-  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: bioton-trade.ru
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  type: vless
-  server: 95.129.236.54
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: lk.nehtar.online
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/664a6330e44c11cef47aba817f840caa
-    headers:
-      Host: lk.nehtar.online
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
